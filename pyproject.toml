@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myanmar-subtitle-toolkit"
+version = "0.1.0"
+description = "Burmese subtitle toolkit: SRT timing, text cleanup, TikTok 9:16 line splitting, ASS export"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+myanmar-subs = "myanmar_subtitle_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
